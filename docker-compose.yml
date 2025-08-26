@@ -1,0 +1,14 @@
+version: '3'
+
+
+services:
+  laravel_franken:
+    container_name: laravel_franken
+    image: image_laravel_franaken
+    build: 
+      dockerfile: Dockerfile
+      context: .
+    ports:
+      - 9080:9080
+    env_file:
+      - .env
